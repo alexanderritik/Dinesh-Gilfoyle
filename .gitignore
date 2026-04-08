@@ -1,0 +1,20 @@
+# python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# chat data - private, never push this
+chat/
+data/
+
+# model checkpoints - too large for github
+checkpoints/
+
+# os
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
